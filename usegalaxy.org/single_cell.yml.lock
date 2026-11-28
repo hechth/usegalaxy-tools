@@ -6,6 +6,7 @@ tools:
 - name: scanpy_plot
   owner: iuc
   revisions:
+  - 3560333de511
   - 6adf98e782f3
   - 6f5349dd5c49
   - 70fa84e99463
@@ -115,6 +116,7 @@ tools:
   - 383dcb0500f9
   - 39e945f0b2c1
   - 6f0d0c784f09
+  - 8d71879034eb
   - ee98d611afc6
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
@@ -130,6 +132,7 @@ tools:
 - name: modify_loom
   owner: iuc
   revisions:
+  - 03a479581820
   - 4b0adaa31c95
   - 59be31ac9dc3
   - 7784821452ac
@@ -546,6 +549,7 @@ tools:
   owner: artbio
   revisions:
   - 6864acb21714
+  - cc768b0f41cf
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: snapatac2_clustering
@@ -555,11 +559,13 @@ tools:
   - 8f8bef61fd0b
   - 94ae400dde2f
   - afb90d3485df
+  - d258720d9a42
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: snapatac2_peaks_and_motif
   owner: iuc
   revisions:
+  - 02a7162fc510
   - 588c811fdd48
   - 88192fe25375
   - b9013e0e2b00
@@ -569,6 +575,7 @@ tools:
 - name: snapatac2_plotting
   owner: iuc
   revisions:
+  - 1ac4a5f05f33
   - 370d45e0d1a8
   - c01f0a08ab43
   - fbf62973e556

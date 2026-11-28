@@ -118,6 +118,7 @@ tools:
 - name: openms_idmapper
   owner: galaxyp
   revisions:
+  - 4e6b682b1ee0
   - adca857b4884
   - ea02403ff738
   tool_panel_section_id: proteomics

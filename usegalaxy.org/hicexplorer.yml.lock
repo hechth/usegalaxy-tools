@@ -7,6 +7,7 @@ tools:
   owner: bgruening
   revisions:
   - 01c37e54e86e
+  - e0bf4c323e9d
   - fb7068d30ec9
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
@@ -105,6 +106,7 @@ tools:
   owner: bgruening
   revisions:
   - a4c13ddcc8ee
+  - dae4cf95691d
   - ed2cca6b5de4
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
@@ -167,6 +169,7 @@ tools:
 - name: hicexplorer_hicfindtads
   owner: bgruening
   revisions:
+  - 1f40790a27c8
   - 755df866ad0c
   - ec4b948dc6f0
   tool_panel_section_id: hicexplorer
@@ -300,17 +303,20 @@ tools:
   revisions:
   - 11a3385e03b5
   - 1d201e8378b3
+  - ad32b4b3d438
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
 - name: schicexplorer_schicadjustmatrix
   owner: iuc
   revisions:
   - 2e773e00ceb0
+  - 658ae96f53c4
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
 - name: schicexplorer_schiccluster
   owner: iuc
   revisions:
+  - 3728380d1dff
   - baa3ae7ac42c
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
@@ -383,6 +389,7 @@ tools:
 - name: schicexplorer_schicplotclusterprofiles
   owner: iuc
   revisions:
+  - 0aca9bf1e402
   - 65f2f5d29947
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
@@ -390,6 +397,7 @@ tools:
   owner: iuc
   revisions:
   - 95b1216e1e70
+  - b1f0a9b02efd
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
 - name: schicexplorer_schicqualitycontrol

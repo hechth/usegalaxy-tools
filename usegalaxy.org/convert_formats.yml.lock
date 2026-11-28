@@ -50,6 +50,7 @@ tools:
   owner: devteam
   revisions:
   - 02a5f43cd5d1
+  - 4ba5af45b658
   - 77b41c89d856
   - 8979c288aefb
   - e282bc27be9a
@@ -68,6 +69,7 @@ tools:
   revisions:
   - 297962e79f39
   - 4844c1810c16
+  - 5e0a8c02887c
   - a64c24430f5e
   tool_panel_section_id: convert_formats
   tool_panel_section_label: Convert Formats
@@ -92,6 +94,7 @@ tools:
   - 0f0cf480051b
   - 158b5b2a164a
   - 60ca8d013263
+  - 908df9a9f86b
   - e13f565068d6
   - e5340c09200a
   tool_panel_section_id: convert_formats
@@ -122,6 +125,7 @@ tools:
   - 71730c177cdf
   - 97979c3d179f
   - b21851ddcc79
+  - d8649c4e4c3a
   tool_panel_section_id: convert_formats
   tool_panel_section_label: Convert Formats
 - name: crossmap_gff
@@ -186,6 +190,7 @@ tools:
   - 3e436657dcd0
   - 4dea02886337
   - 69e0806b63a4
+  - 88fecd593368
   tool_panel_section_id: convert_formats
   tool_panel_section_label: Convert Formats
 - name: compress_file

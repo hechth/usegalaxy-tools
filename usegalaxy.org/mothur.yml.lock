@@ -96,6 +96,7 @@ tools:
 - name: mothur_trim_seqs
   owner: iuc
   revisions:
+  - 2fa2a809906d
   - 38eea52b9ef7
   - bf67e22a405f
   - c49a6454726c
@@ -120,6 +121,7 @@ tools:
   - 8bca555fbcaf
   - ae1468c3e1fa
   - af2b5be87d4f
+  - b0c939ffedb0
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
 - name: mothur_summary_tax
@@ -180,6 +182,7 @@ tools:
   - 34e1fbd32a04
   - 67cb43432196
   - 893d9058d563
+  - dfd9c0f08c48
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
 - name: mothur_split_groups
@@ -480,6 +483,7 @@ tools:
   - 693fbc55f70e
   - 7590f83a6419
   - 98abd0047263
+  - a20cda8859c9
   - f9326e93f5c3
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
@@ -574,6 +578,7 @@ tools:
   owner: iuc
   revisions:
   - 17b471efdc40
+  - 9047997faa39
   - b0f1e033e18d
   - bcc475f1af4a
   - d1a9a6260101
@@ -585,6 +590,7 @@ tools:
   revisions:
   - 33a3f68dc34b
   - 88fa82b36a72
+  - 8f1ff98e3ce8
   - abb205c9b967
   - bf608ff56ecf
   tool_panel_section_id: mothur
@@ -665,6 +671,7 @@ tools:
   - 0b5397a74165
   - 143cd841de28
   - 55e975c9a012
+  - 867f9287524e
   - cfdfa41e01a4
   - e29c05b88096
   - ecd90b4198a2
@@ -722,6 +729,7 @@ tools:
 - name: mothur_homova
   owner: iuc
   revisions:
+  - 56466d789ff4
   - 68005ede9e6e
   - 89054fe2207f
   - 8ebe74ce080b
@@ -742,6 +750,7 @@ tools:
 - name: mothur_heatmap_bin
   owner: iuc
   revisions:
+  - 29c31fe039f5
   - 35a719cd08da
   - 5e6fddbd1366
   - 83d3c6dba0b1
@@ -836,6 +845,7 @@ tools:
 - name: mothur_get_mimarkspackage
   owner: iuc
   revisions:
+  - 0083e9dce0eb
   - 2d19319f528a
   - 6c54b38dd0da
   - 6dbc31423c24
@@ -850,6 +860,7 @@ tools:
   - 65853cd9ac99
   - 6fbd83d3a29f
   - b2b145255ece
+  - cacd23a728c8
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
 - name: mothur_get_label
@@ -877,6 +888,7 @@ tools:
   revisions:
   - 03af14e245fb
   - b1c35f71607f
+  - ccf561067548
   - cfeef38a433e
   - dd84e5f5eeaa
   - e4d70a26c19f
@@ -923,6 +935,7 @@ tools:
   owner: iuc
   revisions:
   - 3524ca06478e
+  - 439f60fb9933
   - 89b9efa3c1f0
   - a0ce9fb3f260
   - b587a3a485b8
@@ -955,6 +968,7 @@ tools:
   revisions:
   - 0554c9338ca0
   - 10f5ecfab7bb
+  - 35a6e3d8d160
   - 4d76fba83f24
   - 502323efbd82
   - 57eb5df69242
@@ -984,6 +998,7 @@ tools:
 - name: mothur_degap_seqs
   owner: iuc
   revisions:
+  - 1672f6be9795
   - 1cbf0af70205
   - 2393ecc7387c
   - 6f08af23888a
@@ -1115,6 +1130,7 @@ tools:
   owner: iuc
   revisions:
   - 20e764494303
+  - 75546bbc441b
   - 7ad44d831a1f
   - a735e855f28f
   - ad924a6328cc
@@ -1124,6 +1140,7 @@ tools:
   owner: iuc
   revisions:
   - 17081663ab68
+  - 576d044cbbc0
   - 5d8809423177
   - 931e9b25e81d
   - fec1c905cb22
@@ -1136,6 +1153,7 @@ tools:
   - 2f5d4d86eb9a
   - 5da484e2c7a4
   - 65b370206748
+  - 7aa4cfb71009
   - 8ca80de3f4ef
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
@@ -1144,6 +1162,7 @@ tools:
   revisions:
   - 02446d12c359
   - 29882f4a1ef3
+  - 53cc7f5a8989
   - 86b2201a1f4b
   - c384c39c9c27
   - ec7c3ecca41a
@@ -1259,6 +1278,7 @@ tools:
 - name: mothur_align_seqs
   owner: iuc
   revisions:
+  - 04ee0787646e
   - 152ae632ab19
   - 5d134e0b31fd
   - 72276610cdfa

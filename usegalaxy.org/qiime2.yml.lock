@@ -8,11 +8,13 @@ tools:
   revisions:
   - a0a48c15c573
   - c4a4ba3c7a9c
+  - e7746c84c60d
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
 - name: qiime2__alignment__mafft_add
   owner: q2d2
   revisions:
+  - 3c8af46b66c9
   - 442d1a046fa6
   - 51e7e9d2c302
   tool_panel_section_id: qiime2
@@ -21,12 +23,14 @@ tools:
   owner: q2d2
   revisions:
   - 1d37aa0aed4f
+  - 4facd8fa09a6
   - e8bee857dc0d
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
 - name: qiime2__composition__add_pseudocount
   owner: q2d2
   revisions:
+  - 8cc448683483
   - cd98e4bb92ee
   - f92a9f40c7e1
   tool_panel_section_id: qiime2
@@ -34,6 +38,7 @@ tools:
 - name: qiime2__composition__ancom
   owner: q2d2
   revisions:
+  - 6114b42d3e92
   - e3a9e7cb7b77
   - f072d901c63c
   tool_panel_section_id: qiime2
@@ -41,6 +46,7 @@ tools:
 - name: qiime2__composition__ancombc
   owner: q2d2
   revisions:
+  - 46a04223b59c
   - 4b71e36cc3d2
   - fe99db171ce5
   tool_panel_section_id: qiime2
@@ -48,6 +54,7 @@ tools:
 - name: qiime2__composition__tabulate
   owner: q2d2
   revisions:
+  - 397af24f4bb3
   - 45a7de813cd5
   - 54caf7f5c410
   tool_panel_section_id: qiime2
@@ -55,6 +62,7 @@ tools:
 - name: qiime2__cutadapt__demux_paired
   owner: q2d2
   revisions:
+  - 691d22c2a628
   - 9b5a775806be
   - c6a8822e19f2
   tool_panel_section_id: qiime2
@@ -62,6 +70,7 @@ tools:
 - name: qiime2__cutadapt__demux_single
   owner: q2d2
   revisions:
+  - 37b9ab6237b3
   - d8851a5b9360
   - fcb0c9bd84a3
   tool_panel_section_id: qiime2
@@ -69,6 +78,7 @@ tools:
 - name: qiime2__cutadapt__trim_paired
   owner: q2d2
   revisions:
+  - 7a93cef64ba7
   - b2b61aecb444
   - b7fc07bacdb2
   tool_panel_section_id: qiime2
@@ -77,6 +87,7 @@ tools:
   owner: q2d2
   revisions:
   - 42cd76be2cbf
+  - 5a9171c06d72
   - 9a9d639bd2ec
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
@@ -84,6 +95,7 @@ tools:
   owner: q2d2
   revisions:
   - a22807aaff34
+  - c0de44a3c93f
   - d777f76179b6
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
@@ -91,6 +103,7 @@ tools:
   owner: q2d2
   revisions:
   - 06bacd08bb47
+  - 569b33f54ed0
   - d2bf79e0bd52
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
@@ -99,6 +112,7 @@ tools:
   revisions:
   - 16c1fce384ab
   - 377a0bd6edd4
+  - 72a77c0fc44b
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
 - name: qiime2__dada2__denoise_single
@@ -111,6 +125,7 @@ tools:
 - name: qiime2__deblur__denoise_16s
   owner: q2d2
   revisions:
+  - 9f0d6eb2339d
   - ab9ed5ac604c
   - b883cbea5623
   tool_panel_section_id: qiime2
@@ -316,6 +331,7 @@ tools:
   revisions:
   - 21c17986c882
   - 955fd41ac481
+  - f302618bba77
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
 - name: qiime2__diversity_lib__alpha_passthrough
@@ -323,6 +339,7 @@ tools:
   revisions:
   - 444cd66d6101
   - 98ae2621b590
+  - 9cdb84be991a
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
 - name: qiime2__diversity_lib__beta_passthrough
@@ -337,6 +354,7 @@ tools:
   revisions:
   - 1fe13f74d48a
   - 4de686329a37
+  - c692f88fd6ea
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
 - name: qiime2__diversity_lib__beta_phylogenetic_passthrough
@@ -350,6 +368,7 @@ tools:
   owner: q2d2
   revisions:
   - 4111b5b17fd4
+  - 464407f09f5b
   - a1422e558f73
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
@@ -413,6 +432,7 @@ tools:
   owner: q2d2
   revisions:
   - 41cb62f3cb7b
+  - 5142eb50d0f1
   - bc3a80afa08d
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
@@ -428,6 +448,7 @@ tools:
   revisions:
   - 6f881a1c40be
   - 778c23c7bcf3
+  - a35a5a93a0de
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
 - name: qiime2__feature_classifier__classify_consensus_blast
@@ -441,6 +462,7 @@ tools:
   owner: q2d2
   revisions:
   - 1006c36b2b57
+  - 30db102ee928
   - f82f2dbf0c04
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
@@ -526,6 +548,7 @@ tools:
   revisions:
   - 3d5a194fbdcb
   - fd3798589de0
+  - fec591c0a8b2
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
 - name: qiime2__feature_table__group
@@ -616,6 +639,7 @@ tools:
   revisions:
   - 70629120ae6c
   - acadff77dd50
+  - add1ecd65761
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
 - name: qiime2__fragment_insertion__classify_otus_experimental
@@ -637,6 +661,7 @@ tools:
   revisions:
   - 157b7ea4cd38
   - 2fa85eae206e
+  - b102c0399031
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
 - name: qiime2__gneiss__assign_ids
@@ -762,12 +787,14 @@ tools:
   revisions:
   - 0e3d1b6523e2
   - 7c4629181605
+  - 9bd79ac5d5a9
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
 - name: qiime2__metadata__distance_matrix
   owner: q2d2
   revisions:
   - 3ff91b9bf4bb
+  - '489568308331'
   - 8a43985a8f35
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
@@ -817,6 +844,7 @@ tools:
   owner: q2d2
   revisions:
   - 05d29a3294de
+  - 1483617982b9
   - 167ee24ffe2f
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
@@ -853,6 +881,7 @@ tools:
   revisions:
   - 2ff23f0ed1ba
   - a874d4dfbac6
+  - f5f46f8e90f5
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
 - name: qiime2__phylogeny__raxml_rapid_bootstrap
@@ -894,12 +923,14 @@ tools:
   owner: q2d2
   revisions:
   - 13f0559220c2
+  - 77d8e3a550c9
   - de2941482b65
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
 - name: qiime2__quality_control__exclude_seqs
   owner: q2d2
   revisions:
+  - 03c51a04d74c
   - 051ac848cd6b
   - cf4229cd0a05
   tool_panel_section_id: qiime2
@@ -916,6 +947,7 @@ tools:
   revisions:
   - 090ca1116927
   - 363bb431c355
+  - c893dd688543
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
 - name: qiime2__sample_classifier__classify_samples
@@ -956,6 +988,7 @@ tools:
 - name: qiime2__sample_classifier__fit_regressor
   owner: q2d2
   revisions:
+  - 767dcee7c5c3
   - c2c6554fda49
   - d0708941b20b
   tool_panel_section_id: qiime2
@@ -971,6 +1004,7 @@ tools:
   owner: q2d2
   revisions:
   - 30cdc8cb01d0
+  - 9e75d09f0dd7
   - ac49a2a49935
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
@@ -1034,6 +1068,7 @@ tools:
   owner: q2d2
   revisions:
   - 16e425d54e64
+  - 23d79b56bb5c
   - f17ae5fa0c60
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
@@ -1069,6 +1104,7 @@ tools:
   owner: q2d2
   revisions:
   - 3dbcb981c4c9
+  - 83c4484cf95e
   - d62c0266f393
   tool_panel_section_id: qiime2
   tool_panel_section_label: QIIME2
@@ -1103,6 +1139,7 @@ tools:
 - name: qiime2__vsearch__uchime_ref
   owner: q2d2
   revisions:
+  - 1b0e65fdda63
   - 7dbbd990440e
   - f13c03b34e2d
   tool_panel_section_id: qiime2
